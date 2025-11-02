@@ -1,0 +1,9 @@
+{
+    "diagnostics.globals": [
+        "vim",
+        "defaults"
+    ],
+    "diagnostics.disable": [
+        "undefined-global"
+    ]
+}
